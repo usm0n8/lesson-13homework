@@ -1,0 +1,14 @@
+C:\Users\НР\Desktop\lesson-13\bin\Debug\net10.0\lesson-13.exe
+C:\Users\НР\Desktop\lesson-13\bin\Debug\net10.0\lesson-13.deps.json
+C:\Users\НР\Desktop\lesson-13\bin\Debug\net10.0\lesson-13.runtimeconfig.json
+C:\Users\НР\Desktop\lesson-13\bin\Debug\net10.0\lesson-13.dll
+C:\Users\НР\Desktop\lesson-13\bin\Debug\net10.0\lesson-13.pdb
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.AssemblyInfoInputs.cache
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.AssemblyInfo.cs
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.csproj.CoreCompileInputs.cache
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.dll
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\refint\lesson-13.dll
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.pdb
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\lesson-13.genruntimeconfig.cache
+C:\Users\НР\Desktop\lesson-13\obj\Debug\net10.0\ref\lesson-13.dll
