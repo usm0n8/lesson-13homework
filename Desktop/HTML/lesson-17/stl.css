@@ -1,0 +1,367 @@
+*{
+    margin: 0;
+}
+.box, .box div{
+    display: flex;
+    align-items: baseline;
+}
+.box img{
+    width: 8%;
+    align-items: baseline;
+}
+.box{
+    justify-content: space-between;
+    width: 85%;
+    margin: 30px auto;
+    align-items: baseline;
+}
+.box .cen{
+    width: 40%;
+    justify-content: space-between;
+}
+.box .but1{
+    border: 0;
+    padding: 20px;
+    width: 15%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 20px;
+}
+.hid{
+    display: none;
+}
+.box2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    align-items: center;
+}
+.box2 .left, .box2 img{
+    width: 40%;
+}
+.box2 h1{
+    font-size: 40px;
+    width: 60%;
+    margin-bottom: 40px;
+}
+.box2 p{
+    font-size: 20px;
+    width: 70%;
+    margin-bottom: 40px;
+}
+.box2 .but2{
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    width: 50%;
+    background-color: darkslategrey;
+    border: 0;
+    border-radius: 10px;
+}
+.h1{
+    text-align: center;
+    font-size: 40px;
+    margin: 100px 0 50px 0;
+}
+.box3{
+    display: flex;
+    width: 95%;
+    margin: 100px auto;
+    justify-content: space-between;
+
+}
+.box3 .b1{
+    width: 30%;
+    background-color: rgba(135, 206, 250, 0.112);
+    border-radius: 5px;
+    padding: 30px 20px;
+}
+.box3 img{
+    width: 100%;
+}
+.box3  h1, p{
+    margin-bottom: 40px;
+}
+.box3 .but3{
+    border: 0;
+    background-color: darkslategray;
+    color: white;
+    padding: 20px;
+    width: 70%;
+    font-size: 20px;
+    border-radius: 8px;
+}
+.box3 .b2{
+    width: 65%;
+    /* justify-content: space-between; */
+    gap: 50px 0px;
+}
+.box3 .b2 .top{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box3 .b2 .top1{
+    width: 40%;
+    background-color: rgba(135, 206, 250, 0.112);
+    border-radius: 5px;
+    padding: 30px 30px;
+}
+.box3 .b2 .top2{
+    width: 40%;
+    background-color: rgba(135, 206, 250, 0.112);
+    border-radius: 5px;
+    padding: 30px 30px;
+}
+.box3 .bott{
+    display: flex;
+    background-color: rgba(135, 206, 250, 0.112);
+    padding: 20px;
+    width: 91.5%;
+    margin: auto;
+    margin: 20px 0 0 16px;
+}
+.box4{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box4 .lef, img{
+    width: 40%;
+}
+.box4 .lef h1, p{
+    margin-bottom: 40px;
+}
+.box4 .lef1{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    text-align: center;
+}
+.box4 .lef1 h4{color: gray;}
+.box4 .lef p{font-size: 20px;}
+.box5 {
+    display: flex;
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.box5 .seg{
+    width: 30%;
+    font-size: 20px;
+    margin-bottom: 100px;
+}
+.box5 .seg .segh{
+    margin-bottom: 10px;
+}
+.box5 .seg2 img{
+    width: 100% !important;
+}
+.box5 .seg2 p, .box5 .seg1 p{
+    align-self: start;
+    margin-bottom: 58px;
+}
+.box5 .seg img{
+    width: 80%;
+    
+}
+.box5 .seg1, .box5 .seg2{
+    align-self: flex-end;
+    /* margin-bottom: 20px; */
+}
+.box5 .seg .div{
+    display: flex;
+    gap: 10px;
+    background-color: rgba(211, 211, 211, 0.662);
+    width: 60%;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+}
+.box6{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 200px;
+    padding-bottom: 100px;
+    margin-bottom: 50px;
+    border-bottom: 2px solid lightgray;
+}
+.box6 h1{
+    font-weight: bolder;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.box6 input{
+    border: 0;
+    border: 2px solid lightgray;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    font-size: 20px;
+}
+.box6 button{
+    border: 0;
+    color: white;
+    background-color: teal;
+    padding: 20px;
+    font-size: 20px;
+    width: 30%;
+    border-radius: 10px;
+}
+.box6 p{
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+.box6 .leff{
+    width: 50%;
+}
+.box7{
+    display: flex;
+    align-items: baseline;
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    font-size: 20px;
+    color: gray;
+}
+.box7 img{
+    width: 10%;
+    align-items: center;
+}
+@media (min-width: 300px) and (max-width: 520px){
+    .box .but1, .cen{
+        display: none !important;
+    }
+    .box .hid{
+        display: block;
+        width: 10%;
+    }
+    .box img{
+        width: 20%;
+    }
+    .box2{
+        flex-wrap: wrap-reverse;
+    }
+    .box .left{
+        text-align: center;
+    }
+    .box2 .left, .box2 img{
+        width: 90%;
+        margin: auto;
+    }
+    .box2 h1{
+        width: 100%;
+        text-align: center;
+    }
+    .box2 p{
+        width: 100%;
+        text-align: center;
+    }
+    .box2 .but2{
+        width: 100%;
+        margin-bottom: 50px;
+    }
+    .box3{
+        flex-direction: column;
+    }
+    .box3 .b2{
+        width: 90%;
+    }
+    .box3 .b1{
+        width: 90%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .box3 .b2 .top{
+        flex-direction: column;
+        width: 95%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .box3 .b2 .top1{
+        width: 95%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .box3 .b2 .top2{
+        width: 95%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .box3 .bott{
+        flex-direction: column-reverse;
+        width: 95%;
+        margin-left: 10px; 
+        margin-bottom: 20px;
+    }
+    .box4{
+        flex-wrap: wrap-reverse;
+    }
+    .box4 .lef, img{
+        width: 90%;
+        text-align: center;
+    }
+    .box4 .lef1{
+        flex-direction: column;
+    }
+    .box4 .mlef1{
+        margin-bottom: 80px;
+    }
+    .box5{
+        flex-wrap: wrap;
+    }
+    .box5 .seg{
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+    .box5 .seg .segh{
+        margin-bottom: 40px;
+    }
+    .box5 .div{
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .box6{
+        flex-wrap: wrap;
+    }
+    .box6 img{
+        width: 90%;
+        margin: auto;
+    }
+    .box6 .leff{
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+    .box6 input{
+        width: 87%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .box6 button{
+        width: 100%;
+        margin: auto;
+    }
+    .box7{
+        flex-wrap: wrap;
+    }
+    .box7 p{
+        width: 99%;
+        margin: auto;
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+    .box7 img{
+        /* display: block; */
+        width: 30%;
+        margin: auto;
+        margin-bottom: 40px;
+    }
+}

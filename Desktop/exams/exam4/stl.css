@@ -1,0 +1,1042 @@
+*{margin: 0;}
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 20px 20px;
+    color: gray;
+}
+.box a{
+    color: gray;
+}
+.box p{
+    margin-bottom: 5px;
+}
+.box .nom{
+    color: darkcyan;
+}
+.box .mb1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.box .b4{
+    display: none;
+}
+.box .but1{
+    background-color: aquamarine;
+    border: 0;
+    padding: 10px;
+    border-radius: 10px;
+}
+.box .but2{
+    border: 0;
+    color: darkblue;
+    padding: 15px;
+    width: 70%;
+    font-size: 15px;
+}
+.box .b3{
+    display: flex;
+    gap: 10px;
+    width: 20%;
+}
+.box2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px 20px 20px;
+}
+.box2 .lef{
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box2 select{
+    width: 10%;
+    border: 0;
+}
+.box2 .right, .rb1{
+    display: flex;
+    align-items: center;
+}
+.box2 .rb1{
+    gap: 10px;
+}
+.box2 .right{
+    width: 35%;
+    justify-content: space-evenly;
+}
+.box2 button{
+    border: 0;
+    color: white;
+    background-color: darkblue;
+    padding: 15px;
+    width: 40%;
+    border-radius: 10px;
+}
+.box3{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    padding: 50px 0;
+}
+.box3 .b1{
+    width: 40%;
+    color: white;
+}
+.box3 h1{
+    font-size: 65px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.box3 p{
+    font-size: 22px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+.box3 button{
+    border: 0;
+    background-color: rgb(44, 209, 154);
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    width: 40%;
+    border-radius: 10px;
+}
+.box4{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.box4 .b1{
+    background-color: rgb(238, 234, 234);
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-grow: 1;
+    margin-top: -60px;
+}
+.box4 h3, .box4 p, .box4 hr{
+    margin-bottom: 20px;
+}
+.box4 button{
+    border: 0;
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    /* font-size: 20px; */
+    width: 100%;
+    border-radius: 10px;
+}
+.box5{
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    padding: 50px;
+    /* display: flex; */
+    align-items: center;
+    width: 83%;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+.box5 .b1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 60px;
+}
+.box5 .b1 p{
+    width: 28%;
+}
+.box5 .b2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.box5 .mb1{
+    display: flex;
+    gap: 20px;
+}
+.box5 input, .box5 button, .box5 select{
+    display: block;
+    flex-grow: 1;
+    padding: 20px;
+    border: 0;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.box5 .chek{
+    display: flex;
+    width: 27%;
+    align-items: baseline;
+    gap: 10px;
+    color: white;
+}
+.box5 button{
+    color: white;
+    background-color: aqua;
+}
+.box5 span{text-decoration: underline;}
+.box6{
+    display: flex;
+    justify-content: space-evenly;
+    width: 95%;
+    margin: auto;
+    align-items: center;
+}
+.box6 .b1{
+    width: 50%;
+}
+.box6 h1{
+    font-size: 45px;
+    width: 70%;
+    margin-bottom: 50px;
+}
+.box6 p{
+    font-size: 20px;
+    width: 90%;
+}
+.box6 img{
+    width: 40%;
+}
+.box7{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    background-color: rgb(242, 239, 239);
+    padding: 50px;
+    border-radius: 5px;
+    margin-bottom: 100px;
+}
+.box7 .b1{
+    flex-grow: 1;
+}
+.box7 .b1 h1{
+    color: blue;
+    margin: 20px 0;
+}
+.box7 .b1 p{
+    width: 80%;
+}
+.box8{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.box8 h1{
+    font-size: 40px;
+}
+.box8 button{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.box8 .but1{
+    background-color: rgb(183, 230, 183);
+    color: darkblue;
+}
+.box8 .but2{
+    background-color: darkblue;
+    color: rgb(183, 230, 183);
+}
+.box9{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 100px;
+}
+.box9 .b1{
+    flex-grow: 1;
+    background-color: rgb(208, 247, 208);
+}
+.box9 .b2 button{
+    margin-top: 20px;
+}
+.box9 .b1 p{
+    font-size: 20px;
+    width: 75%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.box9 button{
+    border: 0;
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.h1{
+    width: 90%;
+    margin: auto;
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+.box10{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+.box10 .b1{
+    display: flex;
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    width: 50%;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+.box10 img{
+    width: 50%;
+}
+.box10 .mb1{
+    width: 50%;
+}
+.box10 h3{
+    background-color: aqua;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 30px;
+    width: 60%;
+}
+.box10 h1{
+    font-size: 60px;
+    color: white;
+    margin: 100px 0px 20px 50px;
+}
+.box10 p{
+    font-size: 30px;
+    color: white;
+    width: 80%;
+    margin: 10px 0 0 50px;
+}
+.box11{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.box11 h1{
+    font-size: 40px;
+    width: 40%;
+}
+.box11 button{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.box11 .but1{
+    background-color: rgb(183, 230, 183);
+    color: darkblue;
+}
+.box11 .but2{
+    background-color: darkblue;
+    color: rgb(183, 230, 183);
+}
+.box12 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 10px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+.box12 .b1{
+    flex-grow: 1;
+}
+.box12 h3{
+    color: blue;
+    margin: 10px 0;
+}
+.box13{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.box13 h1{
+    font-size: 40px;
+    width: 40%;
+}
+.box13 button{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.box13 .but1{
+    background-color: rgb(183, 230, 183);
+    color: darkblue;
+}
+.box13 .but2{
+    background-color: darkblue;
+    color: rgb(183, 230, 183);
+}
+.box14{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    font-size: 20px;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+.box14 .b1{
+    flex-grow: 1;
+}
+.box14 h4{
+    color: gray;
+    margin-bottom: 40px;
+}
+.box14 p{
+    margin-top: 40px;
+}
+.box14 button{
+    border: 0;
+    color: #00BAC6;
+    border: 2px solid #00BAC6;
+    padding: 15px;
+    width: 30%;
+    background-color: white;
+    margin-top: 40px;
+}
+.box14 span{
+    color: #00BAC6;
+}
+.box15{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.box15 h1{
+    font-size: 40px;
+    width: 80%;
+}
+.box15 button{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.box15 .but1{
+    background-color: rgb(183, 230, 183);
+    color: darkblue;
+}
+.box15 .but2{
+    background-color: darkblue;
+    color: rgb(183, 230, 183);
+}
+.box16{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 100px;
+}
+.box16 .b1{
+    flex-grow: 1;
+    background-color: rgb(245, 243, 243);
+}
+.box16 h5, .box16 h1{
+    color: #00BAC6;
+    margin-left: 20px;
+}
+.box16 h5{
+    margin-top: 30px;
+}
+.box16 h1{
+    margin-bottom: 30px;
+}
+.box16 p{
+    color: gray;
+    margin-left: 20px;
+    margin-bottom: 50px;
+}
+.mb17{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.mb17 button{
+    border: 0;
+    padding: 20px;
+    width: 20%;
+    color: white;
+    background-color: aqua;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.box17{
+    display: flex;
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    flex-direction: column;
+    padding: 60px 40px;
+    margin-bottom: 100px;
+}
+.box17 .b2{
+    display: flex;
+    color: white;
+}
+.box17 .b1{
+    flex-grow: 1;
+}
+.box17 h2{
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+.box17 .mb2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+.box18{
+    width: 95%;
+    margin: auto;
+    margin-bottom: 100px;
+}
+.h4{text-align: center; margin-bottom: 40px; font-size: 40px;}
+.box19{
+    display: flex;
+    align-items: center;    
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.box19 h1{
+    font-size: 40px;
+    width: 80%;
+}
+.box19 button{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.box19 .but1{
+    background-color: rgb(183, 230, 183);
+    color: darkblue;
+}
+.box19 .but2{
+    background-color: darkblue;
+    color: rgb(183, 230, 183);
+}
+.box20{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    gap: 20px;
+    margin-bottom: 100px;
+}
+.box20 .b1{
+    flex-grow: 1;
+}
+.box20 .b1 img{
+    margin-bottom: 50px;
+}
+.p20{
+    color: aqua;
+    margin-top: -20px;
+}
+.img{
+    margin-top: -200px;
+    margin-left: 200px;
+}
+.h5{
+    font-size: 40px;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.png{
+    width: 90%;
+    margin-left: 80px;
+    margin-bottom: 50px;
+}
+.box21{
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    padding: 50px;
+    /* display: flex; */
+    align-items: center;
+    width: 83%;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+.box21 .b1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 60px;
+}
+.box21 .b1 p{
+    width: 28%;
+}
+.box21 .b2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.box21 .mb1{
+    display: flex;
+    gap: 20px;
+}
+.box21 input, .box21 button, .box21 select{
+    display: block;
+    flex-grow: 1;
+    padding: 20px;
+    border: 0;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.box21 .chek{
+    display: flex;
+    width: 27%;
+    align-items: baseline;
+    gap: 10px;
+    color: white;
+}
+.box21 button{
+    color: white;
+    background-color: aqua;
+}
+.box5 span{text-decoration: underline;}
+.last {
+    background-color: #F0F6F9;
+}
+.last button {
+    background-color: #F0F6F9;
+}
+.last {
+    padding-top: 30px !important;
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+}
+.lastp {
+    display: flex;
+    padding: 0px 6%;
+    background-color: #F0F6F9;
+    justify-content: space-between;
+    align-items: center;
+}
+.lastp p {
+    width: 27%;
+    color: #4F4F4F;
+    font-size: 20px;
+}
+.lastp h2, .lastp1 h2{
+    color: #00578A;
+}
+.lastp button, .lastp1 .zvonok1 {
+    color: #4F4F4F;
+    padding: 15px 30px;
+    font-size: 15px;
+    background-color: #E3EFF5;
+    border: none;
+}
+.lastp1 {
+    padding: 0px 6%;
+    display: flex;
+    background-color: #F0F6F9;
+}
+.last1 {
+    padding-bottom: 20px;
+    background-color: #F0F6F9;
+}
+.last1 .ppp {
+    text-align: end;
+    padding-left: 6%;
+    padding-right: 6%;
+    background-color: #F0F6F9;
+    font-size: 18px;
+}
+.lastp1 h2{
+    margin-left: 425px;
+    margin-right: 63px;
+}
+.lastp1 p {
+    font-size: 20px;
+    color: #4F4F4F;
+}
+.vkontacte {
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    background-color: #F0F6F9;
+}
+.vkontacte a {
+    color: #7F8D94;
+}
+.social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.vkontacte p {
+    font-size: 18px;
+}
+.information {
+    margin: 20px 6%;
+    line-height: 1.4;
+}
+.g, .zvonok1, .ppp1, .medic1, .ppp2, #a{
+    display: none;
+}
+@media (max-width: 520px){
+    .box .b1, .box .b2, .box .b3{
+        display: none;
+    }
+    .box .b4{
+        display: block;
+        display: flex;
+        width: 30%;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .box2{display: none;}
+    .box3{
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .box3 .b1{
+        width: 90%;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .box3 img{
+        width: 90%;
+        margin: auto;
+    }
+    .box3 h1{
+        font-size: 50px;
+    }
+    .box3 button{
+        width: 50%;
+    }
+    .box4{
+        flex-wrap: wrap;
+    }
+    .box4 .b1{
+        width: 90%;
+        margin: auto;
+        margin-top: -40px;
+    }
+    .box4 h3, .box4 p, .box4 hr{
+    margin-bottom: 40px;
+    }
+    .box4 button{
+        padding: 20px;
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+    .box5{
+        width: auto;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .box5 .b1{
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+    }
+    .box5 .b1 p{
+        width: auto;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .box5 .b2{
+        flex-direction: column;
+    }
+    .box5 .mb1{
+        flex-direction: column;
+    }
+    .box5 .chek{
+        width: 90%;
+    }
+    .box6{
+        margin-bottom: 20px;
+    }
+    .box6 img{
+        display: none;
+    }
+    .box6 .b1{
+        width: 95%;
+        margin: auto;
+    }
+    .box6 .b1 p, .box6 .b1 h1{
+        width: 100%;
+    }
+    .box7{
+        flex-wrap: wrap;
+        width: 70%;
+        justify-content: center;
+        margin: auto;
+    }
+    .box7 .b1{
+        width: 50%;
+        /* width: 100%; */
+    }
+    .box8{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .box8 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box9 .b3{display: none;}
+    .box9 .b1 img{
+        width: 100%;
+    }
+    .box10 .b1{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .box10 h3, .box10 p, .box10 h1{
+        width: 100%;
+    }
+    .box10 img{
+        width: 100%;
+    }
+    .box10 .b2{display: none;}
+    .box11{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .box11 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box12 .b2{display: none;}
+    .box12 {
+        width: 90%;
+        margin: auto;
+        margin-top: 50px;
+    }
+    .box12 .b1{
+        width: 100%;
+    }
+    .box12 .b1 img{
+        width: 100%;
+    }
+    .box12 .b1 h3, .box12 .b1 p{
+        font-size: 20px;
+    }
+    .box13{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .box13 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box14{
+        margin-top: 20px;
+        width: 95%;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .box14 .b2{display: none;}
+    .box15{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .box15 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box16 .b2{display: none;}
+    .box16{
+        width: 95%;
+        margin: auto;
+        font-size: 20px;
+    }
+    .box16 .b1{
+        width: 100%;
+    }
+    .box16 img{width: 100%;}
+    .mb17{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .mb17 button{
+        width: 100%;
+    }
+    .mb17 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box17 .b3{display: none;}
+    .box18{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 10px;
+        /* margin: auto; */
+    }
+    .box18 img{
+        width: 30%;
+        align-items: center;    
+    }
+    .box19{
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+    .box19 h1{
+        width: 100%;
+        margin-bottom: 40px;
+        margin-top: 50px;
+    }
+    .box20 .b2{display: none;}
+    .box20 .b1{
+        width: 100%;
+        font-size: 20px;
+    }
+    .box20{
+        width: 90%;
+        margin: auto;
+    }
+    .box20 img{
+        width: 90%;
+        margin-top: 40px;
+    }
+    .png{
+        margin-left: 30px;
+    }
+    .box21{
+        width: auto;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .box21 .b1{
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+    }
+    .box21 .b1 p{
+        width: auto;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .box21 .b2{
+        flex-direction: column;
+    }
+    .box21 .mb1{
+        flex-direction: column;
+    }
+    .box21 .chek{
+        width: 90%;
+    }
+    .last {
+        flex-direction: column;
+    }
+    .doctors10 {
+        flex-direction: column;
+    }
+    .lastp .medic {
+        display: none;
+    }
+    .lastp .zvonok {
+        display: none;
+    }
+    .lastp1{
+        flex-direction: column;
+    }
+    .lastp1 h2 {
+        margin-left: 0;
+    }
+    .gg, .ppp {
+        display: none;
+    }
+    .g, .zvonok1, .ppp1, .medic1, .pp2, #a {
+        display: block;
+    }
+    .vkontacte {
+        flex-wrap: wrap;
+        gap: 40px 0px;
+    }
+    .vkontacte a {
+        display: none;
+    }
+    .social {
+        margin-bottom: 40px;
+    }
+    .vkontacte {
+        gap: 10px 20px;
+    }
+    .vkontacte p {
+        font-size: 24px;
+    }
+    .vkontacte .ppp1 {
+        font-size: 24px;
+    }
+    .medic1 {
+        margin: 0 5%;
+        font-size: 24px;
+    }
+    #a {
+        margin: 0 5%;
+        color: #7F8D94;
+        font-size: 18px;
+    }
+    .doctors10 button{
+        margin-top: 20px;
+        font-size: 28px;
+    }
+    .last1 h2{
+        margin-top: 10px;
+        font-size: 28px;
+    }
+    .g {
+        margin-top: 20px;
+    }
+    .zvonok1 {
+        margin-top: 30px;
+    }
+    .information {
+        font-size: 18px;
+    }
+}

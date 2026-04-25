@@ -1,0 +1,504 @@
+* {
+  margin: 0;
+}
+
+.box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 100px;
+  color: darkblue;
+}
+
+.box h2 {
+  font-size: 35px;
+}
+
+.box .b1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 22%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  font-size: 20px;
+}
+
+.box button {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 10%;
+  font-size: 16px;
+  margin-top: 0px;
+}
+
+.box2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 200px;
+}
+
+.box2 .b1 {
+  width: 45%;
+}
+
+.box2 .b1 h1 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 40px;
+  width: auto;
+  font-size: 55px;
+}
+
+.box2 .b1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 40px;
+  width: 90%;
+}
+
+.box2 .b1 button {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 30%;
+  font-size: 16px;
+  margin-top: 0px;
+}
+
+.box2 .b2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 49%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.box2 .b2 .img2 {
+  -ms-flex-item-align: end;
+      align-self: flex-end;
+  margin-bottom: -80px;
+}
+
+.box3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 100px;
+}
+
+.box3 .b1 {
+  width: 58%;
+}
+
+.box3 .b1 h2 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 40px;
+  width: 90%;
+}
+
+.box3 .b1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.box3 .b1 button {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 20%;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.box4 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  width: 90%;
+  margin-bottom: 200px;
+}
+
+.box4 .b1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 0px;
+}
+
+.box4 .b1 .mb1 {
+  width: 50%;
+}
+
+.box4 .b1 .mb1 h2 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 40px;
+  width: 90%;
+}
+
+.box4 .b1 .mb1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 0px;
+  width: auto;
+}
+
+.box5 {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.box5 h2 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 30px;
+  width: auto;
+}
+
+.box5 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 50px;
+  width: 47%;
+  margin: 30px auto;
+}
+
+.box5 button {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 13%;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.box6 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+  margin-bottom: 200px;
+}
+
+.box6 .b1 {
+  -webkit-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+}
+
+.box6 .b1 h2 {
+  margin: 30px 0;
+}
+
+.box6 .b1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 30px;
+  width: 95%;
+}
+
+.box6 .b1 button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  color: gray;
+  border: 0;
+  background-color: white;
+}
+
+.box7 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 0;
+  margin-bottom: 100px;
+  color: darkblue;
+  -webkit-box-pack: stretch;
+      -ms-flex-pack: stretch;
+          justify-content: stretch;
+}
+
+.box7 .b1 h3 {
+  margin-bottom: 40px;
+}
+
+.box7 .b1 h1 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 40px;
+  width: auto;
+}
+
+.box7 .b1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 40px;
+  width: 50%;
+}
+
+.box7 .b1 .buton1 {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 15%;
+  font-size: 16px;
+  margin-top: 0;
+}
+
+.box7 .b1 .buton2 {
+  color: white;
+  background-color: darkblue;
+  border: 0;
+  padding: 15px;
+  border-radius: 5px;
+  width: 30%;
+  font-size: 16px;
+  margin-top: 0;
+  background-color: white;
+  color: darkblue;
+}
+
+.box7 .b2 {
+  width: 50%;
+}
+
+.box7 .b2 .mb1, .box7 .b2 .mb2, .box7 .b2 .mb3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  font-size: 30px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 20px;
+  margin-bottom: 20px;
+  -webkit-box-shadow: 0 0 10px gray;
+          box-shadow: 0 0 10px gray;
+}
+
+.box7 .b2 .mb1 button, .box7 .b2 .mb2 button, .box7 .b2 .mb3 button {
+  border: 0;
+  border-radius: 50%;
+  background-color: rgba(255, 166, 0, 0.359);
+  height: 40px;
+  width: 40px;
+}
+
+.box7 .b2 .mb2 {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.box7 .b2 .mb2 button {
+  background-color: orange;
+}
+
+.box7 .b2 .mb2 .p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 0;
+  width: auto;
+}
+
+.box7 .b2 .mb2 .div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-bottom: 20px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  width: 100%;
+}
+
+.box8 {
+  color: darkblue;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.box8 h1 {
+  font-size: 40px;
+  color: darkblue;
+  margin-bottom: 100px;
+  width: auto;
+}
+
+.box8 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 0px;
+  width: 60%;
+  margin: 50px auto;
+}
+
+.box8 .mb1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 6%;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin: 20px auto;
+}
+
+.box9 {
+  background-color: darkblue;
+  color: white;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 0;
+  width: auto;
+  justify-content: space-between;
+  padding: 50px;
+  -webkit-box-align: baseline;
+      -ms-flex-align: baseline;
+          align-items: baseline;
+}
+
+.box9 .b1 {
+  margin-bottom: -10px;
+}
+
+.box9 .b1 h1 {
+  margin-bottom: 20px;
+}
+
+.box9 .b1 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 40px;
+  width: 45%;
+  color: #abaaaa;
+}
+
+.box9 .b1 .mb1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 30%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.box9 .b2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  margin: 40px auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 0;
+  width: 40%;
+  -webkit-box-align: baseline;
+      -ms-flex-align: baseline;
+          align-items: baseline;
+  margin-right: -5px;
+}
+
+.box9 .b2 h3 {
+  margin-bottom: 20px;
+}
+
+.box9 .b2 p {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 20px;
+  width: auto;
+  color: #c1bdbd;
+}
+/*# sourceMappingURL=stl.css.map */

@@ -1,0 +1,5 @@
+1) npm install tailwindcss @tailwindcss/cli
+2)@import "tailwindcss";
+3)npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch
+
+dotnet add package Npgsql --version 10.0.2

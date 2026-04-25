@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.s{
+    display: flex;
+    margin: 10px;
+}
+.s p{
+    background-color: black;
+    color: white;
+    margin: 5px 3px 3px 3px;
+    font-size: 68px;
+    padding: 10px 10px;
+    font-weight: bold;
+}
+.box{
+    display: flex;
+    margin-bottom: 20px;
+}
+.b1{
+    width: 31.5%;
+    margin: 0 0 0 15px;
+    box-shadow: 0 0 40px 1px lightgray;
+}
+
+.color .ho{
+    color: red;
+    font-size: 32px !important;
+    margin-bottom: 40px !important;
+    font-weight: bolder;
+}
+.color span{
+    text-decoration: line-through;
+}
+.color .n{
+    background-color: gold;
+    text-decoration: none;
+    padding: 5px;
+}
+.color .sena{
+    margin-bottom: 10px;
+}
+.color{
+    padding: 20px 15px;
+    font-size: 28px;
+}
+.tripl{
+    font-style: italic;
+    margin: 10px 0 10px 0;
+}
+.b1 h2{
+    background-color: rgb(248, 57, 57);
+    color: white;
+    padding: 15px;
+    font-size: 32px;
+}
+.b1 h4{
+   background-color: rgb(248, 57, 57);
+   color: lightgray;
+   padding: 20px; 
+   font-size: 20px;
+}
+.b1 .mid{
+    background-color: rgb(61, 161, 223);
+}
+.b1 .mob{
+    background-color: rgb(61, 161, 223);
+}
+.color1{
+    padding: 20px 15px;
+    font-size: 28px;
+    background-color: rgb(250, 216, 62);
+}
+.color1 .sena{
+    margin-bottom: 10px;
+}
+.color1 .ho{
+    color: red;
+    font-size: 32px !important;
+    margin-bottom: 40px !important;
+
+}
+.color1 span{
+    text-decoration: line-through;
+}
+.color1 .n{
+    background-color: gold;
+    text-decoration: none;
+    padding: 5px;
+}
+.box2{display: flex;}
+.box2 h2{
+    background-color: rgb(16, 153, 16);
+}
+.box2 h4{
+   background-color: rgb(16, 153, 16);
+   color: lightgray;
+   padding: 20px; 
+   font-size: 20px;
+}
+.box2 .n{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: white;
+    background-color: red;
+}
+.box2 .mid{
+    color: black;
+    background-color: rgb(255, 208, 54);
+}
+.box2 .color1{
+    background-color: rgb(255, 208, 54);
+}
+.box2 .mob{
+    background-color: rgb(255, 208, 54);
+    color: gray;
+}
+.box2 .bot{
+    color: black;
+    background-color: white;
+}

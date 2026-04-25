@@ -1,0 +1,16 @@
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\bin\Debug\net10.0\Infrasteucture.deps.json
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\bin\Debug\net10.0\Infrasteucture.dll
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\bin\Debug\net10.0\Infrasteucture.pdb
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\bin\Debug\net10.0\Domain.dll
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\bin\Debug\net10.0\Domain.pdb
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.csproj.AssemblyReference.cache
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.AssemblyInfoInputs.cache
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.AssemblyInfo.cs
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.csproj.CoreCompileInputs.cache
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.sourcelink.json
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infraste.83955C78.Up2Date
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.dll
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\refint\Infrasteucture.dll
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\Infrasteucture.pdb
+C:\Users\НР\Desktop\lesson-15\Infrasteucture\obj\Debug\net10.0\ref\Infrasteucture.dll

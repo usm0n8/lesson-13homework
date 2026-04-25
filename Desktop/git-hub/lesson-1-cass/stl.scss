@@ -1,0 +1,262 @@
+*{margin: 0;}
+@mixin boxs ($mar){
+    display: flex;
+    align-items: center;
+    width: 90%;
+    margin: 40px auto;
+    justify-content: space-between;
+    margin-bottom: $mar;
+}
+@mixin buton ($wid, $mart){
+    color: white;
+    background-color: darkblue;
+    border: 0;
+    padding: 15px;
+    border-radius: 5px;
+    width: $wid;
+    font-size: 16px;
+    margin-top: $mart;
+}
+@mixin h1 ($mar, $wid){
+    font-size: 40px;
+    color: darkblue;
+    margin-bottom: $mar;
+    width: $wid;
+}
+@mixin p ($mar, $dar){
+    font-size: 20px;
+    color: gray;
+    margin-bottom: $mar;
+    width: $dar;
+}
+.box{
+    @include boxs (100px);
+    color: darkblue;
+    h2{
+        font-size: 35px;
+    }
+    .b1{
+        display: flex;
+        width: 22%;
+        justify-content: space-between;
+        font-size: 20px;
+    }
+    button{
+        @include buton (10%, 0px);
+    }
+}
+.box2{
+    @include boxs (200px);
+    .b1{
+        width: 45%;
+        h1{
+            @include h1(40px, auto);
+            font-size: 55px;
+        }
+        p{
+            @include p(40px, 90%);
+        }
+        button{
+            @include buton(30%, 0px);
+        }
+    }
+    .b2{
+        display: flex;
+        width: 49%;
+        justify-content: space-between;
+        .img2{
+            align-self: flex-end;
+            margin-bottom: -80px;
+        }
+    }
+}
+.box3{
+    @include boxs (100px);
+    .b1{
+        width: 58%;
+        h2{
+            @include h1 (40px, 90%);
+        }
+        p{
+            @include p(20px, 80%);
+        }
+        button{
+            @include buton(20%, 20px);
+        }
+    }
+}
+.box4{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin-bottom: 200px;
+    .b1{
+        @include boxs(0px);
+        .mb1{
+            width: 50%;
+            h2{
+                @include h1(40px, 90%);
+            }
+            p{
+                @include p(0px, auto);
+            }
+        }
+    }
+}
+.box5{
+    text-align: center;
+    margin-bottom: 80px;
+    h2{
+        @include h1 (30px, auto);
+    }
+    p{
+        @include p(50px, 47%);
+        margin: 30px auto;
+    }
+    button{
+        @include buton(13%, 10px)
+    }
+}
+.box6{
+    display: flex;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 200px;
+    .b1{
+        flex-grow: 1;
+        h2{
+            margin: 30px 0;
+        }
+        p{
+            @include p(30px, 95%)
+        }
+        button{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 20px;
+            color: gray;
+            border: 0;
+            background-color: white
+        }
+    }
+}
+.box7{
+    @include boxs(0);
+    margin-bottom: 100px;
+    color: darkblue;
+    justify-content: stretch;
+    .b1{
+        h3{
+            margin-bottom: 40px;
+        }
+        h1{
+            @include h1(40px, auto);
+        }
+        p{
+            @include p(40px, 50%);
+        }
+        .buton1{
+            @include buton (15%, 0);
+        }
+        .buton2{
+            @include buton (30%, 0);
+            background-color: white;
+            color: darkblue;
+        }
+
+    }
+    .b2{
+        width: 50%;
+        .mb1, .mb2, .mb3{
+            display: flex;
+            font-size: 30px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px gray;
+            button{
+                border: 0;
+                border-radius: 50%;
+                background-color: rgba(255, 166, 0, 0.359);
+                height: 40px;
+                width: 40px;
+            }
+        }
+        .mb2{
+            flex-direction: column;
+            button{
+                background-color: orange;
+            }
+            .p{
+                    @include p(0, auto);
+                    // font-size: 18px;
+            }
+            .div{
+                display: flex;
+                margin-bottom: 20px;
+                justify-content: space-between;
+                width: 100%;
+            }
+        }
+    }
+}
+.box8{
+    color: darkblue;
+    text-align: center;
+    margin-bottom: 100px;
+    h1{
+        @include h1(100px, auto);
+    }
+    p{
+        @include p(0px, 60%);
+        margin: 50px auto;
+    }
+    .mb1{
+        display: flex;
+        // background-color: aqua;
+        width: 6%;
+        align-items: center;
+        justify-content: space-between;
+        margin: 20px auto;
+    }
+}
+.box9{
+    background-color: darkblue;
+    color: white;
+    @include boxs(0);
+    width: auto;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: baseline;
+    .b1{
+        margin-bottom: -10px;
+        h1{
+            margin-bottom: 20px;
+        }
+        p{
+            @include p(40px, 45%);
+            color: rgb(171, 170, 170)
+        }
+        .mb1{
+            display: flex;
+            width: 30%;
+            justify-content: space-between;
+        }
+    }
+    .b2{
+        @include boxs(0);
+        width: 40%;
+        align-items: baseline;
+        margin-right: -5px;
+        h3{
+            margin-bottom: 20px
+        }
+        p{
+            @include p(20px, auto);
+            color: rgb(193, 189, 189);
+        }
+    }
+}

@@ -1,0 +1,14 @@
+C:\Users\НР\Desktop\exam c#\exam-1\bin\Debug\net10.0\exam-1.exe
+C:\Users\НР\Desktop\exam c#\exam-1\bin\Debug\net10.0\exam-1.deps.json
+C:\Users\НР\Desktop\exam c#\exam-1\bin\Debug\net10.0\exam-1.runtimeconfig.json
+C:\Users\НР\Desktop\exam c#\exam-1\bin\Debug\net10.0\exam-1.dll
+C:\Users\НР\Desktop\exam c#\exam-1\bin\Debug\net10.0\exam-1.pdb
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.AssemblyInfoInputs.cache
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.AssemblyInfo.cs
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.csproj.CoreCompileInputs.cache
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.dll
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\refint\exam-1.dll
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.pdb
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\exam-1.genruntimeconfig.cache
+C:\Users\НР\Desktop\exam c#\exam-1\obj\Debug\net10.0\ref\exam-1.dll

@@ -1,0 +1,186 @@
+*{margin: 0;}
+
+@for $i from 0 to 101{
+    .wid-#{$i}{
+        width: ($i * 1%);
+    }
+    .h-#{$i}{
+        height: ($i * 1vh);
+    }
+    .p-#{$i}{
+        padding: #{$i}px;
+    }
+    .pt-#{$i}{
+        padding-top: #{$i}px;
+    }
+    .pb-#{$i}{
+        padding-bottom: #{$i}px;
+    }
+    .pr-#{$i}{
+        padding-right: #{$i}px;
+    }
+    .pl-#{$i}{
+        padding-left: #{$i}px;
+    }
+    .fz-#{$i}{
+        font-size: #{$i}px;
+    }
+    .h-#{$i}{
+        height: #{$i}vh;
+    }
+    .bor-#{$i}{
+        border: #{$i}px;
+    }
+    .bor-wid-#{$i}{
+        border-width: #{$i}px;
+    }
+    .bor-rad-#{$i}{
+        border-radius: #{$i}px;
+    }
+    .gap-#{$i}{
+        gap: #{$i}px;
+    }
+}
+
+@for $i from 1 to 1001{
+    .m-#{$i}{
+        margin: #{$i}px;
+    }
+    .mt-#{$i}{
+        margin-top: #{$i}px;
+    }
+    .mb-#{$i}{
+        margin-bottom: #{$i}px;
+    }
+    .ml-#{$i}{
+        margin-left: #{$i}px;
+    }
+    .mr-#{$i}{
+        margin-right: #{$i}px;
+    }
+    .r-#{$i}{
+        right: #{$i}px;
+    }
+    .l-#{$i}{
+        left: #{$i}px;
+    }
+    .b-#{$i}{
+        bottom: #{$i}px;
+    }
+    .t-#{$i}{
+        top: #{$i}px;
+    }
+}
+
+$displays: flex, grid, block, inline, inline-block;
+@each $i in $displays{
+    .#{$i}{
+        display: $i;
+    }
+}
+
+@for $i from 0 to 101{
+    @for $j from 0 to 101{
+        .gap-#{$i}-#{$j}{
+            gap: #{$i}px, #{$j}px;
+        }
+    }
+}
+
+@for $i from 1 to 13{
+    .grid-rows-#{$i}{
+        grid-template-rows: repeat(#{$i}, 1fr);
+    }
+    .grid-col-#{$i}{
+        grid-template-columns: repeat(#{$i}, 1fr);
+    }
+    .row-s-#{$i}{
+        grid-row-start: #{$i};
+    }
+    .row-en-#{$i}{
+        grid-row-end: #{$i};
+    }
+    .colm-s-#{$i}{
+        grid-column-start: #{$i};
+    }
+    .colm-en-#{$i}{
+        grid-column-end: #{$i};
+    }
+} 
+
+$jos: (
+    sp-ev: space-evenly,
+    sp-bet: space-between,
+    sp-ar: space-around,
+    cen: center,
+    str: flex-start,
+    end: flex-end,
+    al-its: baseline,
+    stch: stretch,
+    wp: wrap,
+    n-wp: nowrap,
+    wp-r: wrap-reverse,
+    colm: column,
+    colm-r: column-reverse,
+    rw: row,
+    rw-r: row-reverse
+);
+@each $name, $value in $jos{
+    .jscon-#{$name}{
+        justify-content: $value;
+    }
+    .al-its -#{$name}{
+        align-items: $value;
+    }
+    .alcon-#{$name}{
+        align-content: $value;
+    }
+    .fl-wr-#{$name}{
+        flex-wrap: $name;
+    }
+    .fl-dir-#{$name}{
+        flex-direction: $value;
+    }
+    .al-sel-#{$name}{
+        align-self: $vlue;
+    }
+    .jus-sel-#{$name}{
+        justify-self: $value;
+    }
+    .js-itm-#{$name}{
+        justify-items: $value;
+    }
+}
+$bg-color: (
+    bl: rgb(0, 0, 38),
+    yel: rgb(253, 253, 8),
+    mil: rgb(228, 199, 147),
+    gr: rgb(240, 238, 238), 
+    wh: white
+);
+@each $name, $value in $bg-color{
+    .bg-#{$name}{
+        background-color: $value;
+    }
+}
+
+$colors: (
+    white: white,
+    yel: yellow,
+    grey: rgb(157, 155, 155)
+);
+@each $name, $value in $colors{
+    .col-#{$name}{
+        color: $value;
+    }
+    .bor-col-#{$name}{
+        border-color: $value;
+    }
+}
+
+$mar: auto;
+@each $i in $mar{
+    .mar-#{$i}{
+        margin: $i;
+    }
+}

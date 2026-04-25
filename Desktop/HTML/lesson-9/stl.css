@@ -1,0 +1,135 @@
+*{margin: 0;}
+body{
+    background-color: #cedaff;
+}
+.b1{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    padding-top: 50px;
+    margin-bottom: 100px;
+}
+.b1 .t1{
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    align-items: baseline;
+    color: gray;
+}
+.b1 .t1 .or{
+    background-color: orange;
+    padding: 15px;
+    border-radius: 50px;
+    width: 30%;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+.b2{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    margin-bottom: 100px;
+}
+.mn{
+    display: flex;
+    background-color: white;
+    padding: 20px;
+    gap: 4%;
+    margin: 20px 0 20px 5px;
+    border-radius: 10px;
+    box-shadow: 0 0 50px lightgray;
+}
+.mb1{
+    width: 50%;
+}
+.mb1 h1{
+    font-size: 50px;
+    margin-bottom: 80px;
+}
+.mb1 span{
+    color: blue;
+}
+.b3{
+    display: flex;
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 100px;
+    box-shadow: 0 0 50px lightgray;
+}
+.b3 .mn1{
+    display: flex;
+    padding: 20px;
+    margin: 20px 0 20px 5px;
+    gap: 4%;
+}
+.t2 p{
+    margin-top: 10px;
+}
+.t3{
+    text-align: center;
+}
+.t3 h1{
+    font-size: 40px;
+}
+.t3 p{
+    width: 30%;
+    margin: auto;
+    margin-top: 30px;
+    color: gray;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.t4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+.mb2{
+    width: 45%;
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+}
+.mb2 h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.mb2 p{
+    color: gray;
+    margin-bottom: 50px;
+}
+.nam p{
+    border: 1px solid lightblue;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: rgb(235, 245, 248);
+}
+.nam h3{
+    margin-bottom: 10px;
+}
+.mb2 .or{
+    color: white;
+    font-size: 20px;
+    background-color: blue;
+    width: 30%;
+    text-align: center;
+    padding: 15px 20px;
+    border-radius: 50px;
+    box-shadow: 0 5px 10px blue;
+}
+.box{
+    border-top: 2px solid gray;
+}
+.box .or{
+    box-shadow: 0 4px 10px orange;
+}
+.nam span{
+    color: red;
+}

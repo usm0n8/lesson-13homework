@@ -1,0 +1,260 @@
+*{margin: 0;}
+
+@for $i from 0 to 101{
+    .wid-#{$i}{
+        width: ($i * 1%);
+    }
+    .p-#{$i}{
+        padding: #{$i}px;
+    }
+    .pt-#{$i}{
+        padding-top: #{$i}px;
+    }
+    .pr-#{$i}{
+        padding-right: #{$i}px;
+    }
+    .pl-#{$i}{
+        padding-left: #{$i}px;
+    }
+    .p-y-#{$i}{
+        padding-top: #{$i}px;
+        padding-bottom: #{$i}px;
+    }
+    .p-x-#{$i}{
+        padding-right: #{$i}px;
+        padding-left: #{$i}px;
+    }
+    .fz-#{$i}{
+        font-size: #{$i}px;
+    }
+    .h-#{$i}{
+        height: #{$i}vh;
+    }
+    .bor-#{$i}{
+        border: #{$i}px;
+    }
+    .bor-wid-#{$i}{
+        border-width: #{$i}px;
+    }
+    .bor-rad-#{$i}{
+        border-radius: #{$i}px;
+    }
+    .fl-gr-#{$i}{
+        flex-grow: $i;
+    }
+}
+
+$pos: (
+    rel: relative,
+    abs: absolute,
+    fx: fixed,
+    stk: sticky,
+    stt: static
+);
+@each $name, $value in $pos{
+    .ps-#{$name}{
+        position: $value;
+    }
+}
+
+@for $i from 1 to 2001{
+    .h-#{$i}{
+        height: ($i * 1vh);
+    }
+    .m-#{$i}{
+        margin: #{$i}px;
+    }
+    .mt-#{$i}{
+        margin-top: #{$i}px;
+    }
+    .mb-#{$i}{
+        margin-bottom: #{$i}px;
+    }
+    .ml-#{$i}{
+        margin-left: #{$i}px;
+    }
+    .mr-#{$i}{
+        margin-right: #{$i}px;
+    }
+    .r-#{$i}{
+        right: #{$i}px;
+    }
+    .l-#{$i}{
+        left: #{$i}px;
+    }
+    .b-#{$i}{
+        bottom: #{$i}px;
+    }
+    .t-#{$i}{
+        top: #{$i}px;
+    }
+    .z-in-#{$i}{
+        z-index: $i;
+    }
+    .pb-#{$i}{
+        padding-bottom: #{$i}px;
+    }
+}
+
+
+@for $i from 0 to 101{
+    @for $j from 0 to 101{
+        .gap-#{$i}-#{$j}{
+            gap: #{$i}px #{$j}px;
+        }
+    }
+}
+
+
+@for $i from 1 to 10{
+    .op-#{$i}{
+        opacity: ($i * 0.1);
+    }
+}
+
+@for $i from 1 to 13{
+    .grid-rows-#{$i}{
+        grid-template-rows: repeat(#{$i}, 1fr);
+    }
+    .grid-col-#{$i}{
+        grid-template-columns: repeat(#{$i}, 1fr);
+    }
+    .row-s-#{$i}{
+        grid-row-start: #{$i};
+    }
+    .row-en-#{$i}{
+        grid-row-end: #{$i};
+    }
+    .colm-s-#{$i}{
+        grid-column-start: #{$i};
+    }
+    .colm-en-#{$i}{
+        grid-column-end: #{$i};
+    }
+} 
+
+$displays: flex, grid, block, inline, inline-block;
+@each $i in $displays{
+    .#{$i}{
+        display: $i;
+    }
+}
+
+$jos: (
+    sp-ev: space-evenly,
+    sp-bet: space-between,
+    sp-ar: space-around,
+    cen: center,
+    str: flex-start,
+    end: flex-end,
+    bas: baseline,
+    stch: stretch,
+    wr: wrap,
+    n-wp: nowrap,
+    wp-r: wrap-reverse,
+    colm: column,
+    colm-r: column-reverse,
+    rw: row,
+    rw-r: row-reverse
+);
+@each $name, $value in $jos{
+    .jscon-#{$name}{
+        justify-content: $value;
+    }
+    .al-itm-#{$name}{
+        align-items: $value;
+    }
+    .alcon-#{$name}{
+        align-content: $value;
+    }
+    .fl-wr-#{$name}{
+        flex-wrap: $value;
+    }
+    .fl-dir-#{$name}{
+        flex-direction: $value;
+    }
+    .al-sel-#{$name}{
+        align-self: $value;
+    }
+    .js-sel-#{$name}{
+        justify-self: $value;
+    }
+    .js-itm-#{$name}{
+        justify-items: $value;
+    }
+}
+
+$bg-color: (
+    drk: rgb(0, 0, 44),
+    rd: red,
+    bl: rgb(0, 0, 19),
+    rd2: rgba(255, 0, 0, 0.204),
+    org: rgba(255, 166, 0, 0.264),
+    org1: orange,
+    bl1: rgb(80, 182, 246),
+    bl2: rgb(80, 43, 226),
+    wh: white,
+    gr: lightgrey,
+    gr1: gray,
+    wh1: rgba(255, 255, 255, 0.137),
+    ltbl: rgba(17, 100, 152, 0.866),
+    gr2: rgba(255, 255, 255, 0.101),
+    wh2: rgba(255, 255, 255, 0.296),
+    wh3: rgba(255, 255, 255, 0.081),
+    bl3: rgb(2, 2, 69),
+    bl4: rgba(0, 0, 0, 0.37)
+);
+@each $name, $value in $bg-color{
+    .bg-#{$name}{
+        background-color: $value;
+    }
+    .col-#{$name}{
+        color: $value;
+    }
+    .bor-col-#{$name}{
+        border-color: $value;
+    }
+}
+
+$mar: auto;
+@each $i in $mar{
+    .mar-#{$i}{
+        margin: $i;
+    }
+}
+
+$txt:(
+    cen: center,
+    rit: right,
+    lef: left
+);
+@each $name, $value in $txt{
+    .txtal-#{$name}{
+        text-align: $value;
+    }
+}
+
+$shadow: sm, md, lg;
+@each $size in $shadow{
+    .shad-#{$size}{
+        @if $size == sm{
+            box-shadow: 0 0 5px lightgray;
+        }
+    }
+}
+
+$bor-stl:(
+    sol: solid,
+    dash: dashed
+);
+@each $name, $value in $bor-stl{
+    .#{$name}{
+        border-style: $value;
+    }
+}
+
+@for $i from 1 to 100{
+    .fil-gr-#{$i}{
+        filter: grayscale(($i * 1%));
+    }
+}

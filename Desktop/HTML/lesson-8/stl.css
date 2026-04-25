@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.b1{
+    display: flex;
+    /* justify-content: center; */
+    justify-content: space-between;
+    width: 900px;
+    margin: auto;
+    border-bottom: 1px solid grey;
+    /* padding: 20px 0 0 0; */
+}
+.b1 p{
+    color: grey;
+    font-size: auto;
+    font-weight: bold;
+}
+.b1 .a1{
+    color: black;
+}
+.b2{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    width: 980px;
+    margin: auto;
+    padding: 0 0 0 20px;
+    margin-top: 40px;
+}
+.b2 h1{
+    font-size: 48px;
+    width: 20%;
+}
+.b2 .a1{
+    font-size: auto;
+    width: 19%;
+    padding: 30px 50px 0 0;
+}
+.b2 .a2{
+    font-weight: bold;
+    padding-top: 30px;
+}
+.b2 span{
+    color: gray;
+}
+.sur{
+    width: 69%;
+    margin: auto;
+    margin-top: 40px;
+    margin-right: 220px;
+    margin-bottom: 100px;
+    /* background-color: aqua; */
+}
+.sur img{
+    width: 100%;
+}
+.inf{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 100px;
+    background-color: rgb(248, 247, 247);
+    height: 500px;
+}
+.inf h1{
+    margin-bottom: 40px;
+}
+.inf p{
+    margin-bottom: 40px;
+}
+h1, p{
+    text-align: center;
+    margin-bottom: 60px;
+}
+.icon{
+    text-align: center;
+    width: 70%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-bottom: 120px;
+    /* background-color: aqua; */
+}
+.porto{
+    background-color: rgb(250, 248, 248);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 1800px;
+}
+.porto img{
+    width: 60%;
+}
+.porto p{
+    margin: 40px 0 50px 0;
+    text-decoration: underline;
+}
+.porto .a1{
+    margin-bottom: 0 !important;
+}
+.con{
+    text-align: center;
+    padding-top: 100px;
+    margin-bottom: 20px;
+}
+.con .kn{
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    width: 10%;
+    margin: auto;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.oxir{
+    text-align: center;
+    margin: 100px 0 20px 0;
+}
+p{
+    text-align: center;
+    color: gray;
+    margin: 50px 0 100px 0;
+}

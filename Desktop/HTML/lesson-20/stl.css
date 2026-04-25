@@ -1,0 +1,20 @@
+*{margin: 0;}
+body{padding: 20px;}
+.box{
+    display: grid;
+    height: 600px;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 200px);
+    /* place-items: center start; */
+    place-content: space-evenly space-between;
+}
+.b1{
+    border: 5px solid darkblue;
+    /* width: 50%;
+    height: 50%; */
+}
+.b2{
+    place-self: end center;
+    width: 50%;
+    height: 50%;
+}

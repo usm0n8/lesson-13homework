@@ -1,0 +1,65 @@
+body{
+    background-color: blue;
+    color: white;
+}
+
+fieldset{
+    width: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 20px;
+}
+.a1 label, .a2 input{
+    display: block;
+}
+.a1{
+    text-align: right;
+}
+.a2 .z{
+    display: flex;
+}
+ .b, .d{
+    display: flex;
+    align-items: baseline;
+    /* margin-bottom: 10px; */
+ }
+ .b input{
+    width: 30px;
+ }
+ #bra{
+    width: 100px;
+ }
+ .a1 label{
+    font-size: 25px;
+    margin-bottom: 20px;
+ }
+.a2 input{
+    margin-bottom: 30px;
+}
+#bra{
+    margin-bottom: 20px;
+}
+#ex{
+    width: 40px;
+}
+
+.d{
+    gap: 10px;
+}
+legend{
+    font-size: 25px;
+}
+.end{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 20px;
+}
+.end button{
+    border-radius: 50%;
+    font-size: 20px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}

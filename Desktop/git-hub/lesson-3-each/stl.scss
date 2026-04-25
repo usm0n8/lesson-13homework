@@ -1,0 +1,126 @@
+*{margin: 0;}
+@for $i from 0 to 101{
+    .wid-#{$i}{
+        width: ($i * 1%);
+    }
+    .p-#{$i}{
+        padding: #{$i}px;
+    }
+    .pt-#{$i}{
+        padding-top: #{$i}px;
+    }
+    .pb-#{$i}{
+        padding-bottom: #{$i}px;
+    }
+    .pr-#{$i}{
+        padding-right: #{$i}px;
+    }
+    .pl-#{$i}{
+        padding-left: #{$i}px;
+    }
+    .fz-#{$i}{
+        font-size: #{$i}px;
+    }
+    .h-#{$i}{
+        height: #{$i}vh;
+    }
+    .bor-#{$i}{
+        border: #{$i}px;
+    }
+    .bor-wid-#{$i}{
+        border-width: #{$i}px;
+    }
+    .bor-rad-#{$i}{
+        border-radius: #{$i}px;
+    }
+    .gap-#{$i}{
+        gap: #{$i}px;
+    }
+}
+@for $i from 1 to 1000{
+    .m-#{$i}{
+        margin: #{$i}px;
+    }
+    .mt-#{$i}{
+        margin-top: #{$i}px;
+    }
+    .mb-#{$i}{
+        margin-bottom: #{$i}px;
+    }
+    .ml-#{$i}{
+        margin-left: #{$i}px;
+    }
+    .mr-#{$i}{
+        margin-right: #{$i}px;
+    }
+    .r-#{$i}{
+        right: #{$i}px;
+    }
+    .l-#{$i}{
+        left: #{$i}px;
+    }
+    .b-#{$i}{
+        bottom: #{$i}px;
+    }
+    .t-#{$i}{
+        top: #{$i}px;
+    }
+}
+$displays: flex, grid, block, inline, inline-block;
+@each $i in $displays{
+    .dis-#{$i}{
+        display: $i;
+    }
+}
+$js-con: space-between, center, left, right, space-around, space-evenly;
+@each $i in $js-con{
+    .js-con-#{$i}{
+        justify-content: $i;
+    }
+}
+$al-itms: center, flex-start, flex-end, baseline, stretch;
+@each $i in $al-itms{
+    .al-it-#{$i}{
+        align-items: $i;
+    }
+}
+
+
+@for $i from 0 to 101{
+    @for $j from 0 to 101{
+        .gap-#{$i}-#{$j}{
+            gap: #{$i}px, #{$j}px;
+        }
+    }
+}
+$bg-color: (
+    bl: rgb(0, 0, 38),
+    yel: rgb(253, 253, 8),
+    mil: rgb(228, 199, 147),
+    gr: rgb(240, 238, 238), 
+    wh: white
+);
+@each $name, $value in $bg-color{
+    .bg-#{$name}{
+        background-color: $value;
+    }
+}
+$colors: (
+    white: white,
+    yel: yellow,
+    grey: rgb(157, 155, 155)
+);
+@each $name, $value in $colors{
+    .col-#{$name}{
+        color: $value;
+    }
+    .bor-col-#{$name}{
+        border-color: $value;
+    }
+}
+$mar: auto;
+@each $i in $mar{
+    .mar-#{$i}{
+        margin: $i;
+    }
+}
